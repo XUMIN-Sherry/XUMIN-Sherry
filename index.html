@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yumi · Sherry — Game UI Designer</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="container header">
+  <div class="brand">
+    <div class="logo">YS</div>
+    <div>
+      <div style="font-weight:700;color:#fff">Yumi · Sherry</div>
+      <div style="font-size:13px;color:var(--muted)">Game UI Designer · 游戏界面设计师</div>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-lang data-lang-en="Home" data-lang-cn="首页">Home</a>
+    <a href="projects.html" data-lang data-lang-en="Projects" data-lang-cn="作品">Projects</a>
+    <a href="about.html" data-lang data-lang-en="About" data-lang-cn="关于">About</a>
+    <a href="contact.html" data-lang data-lang-en="Contact" data-lang-cn="联系">Contact</a>
+    <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <img src="assets/images/hero.jpg" alt="Hero">
+    <div class="intro">
+      <h1 class="h-title" data-lang data-lang-en="Hi, I'm Yumi — Game UI Designer" data-lang-cn="你好，我是 Yumi —— 游戏UI设计师"></h1>
+      <p class="h-sub" data-lang data-lang-en="I design immersive interfaces that connect players and worlds." data-lang-cn="我专注于打造兼具沉浸感与视觉美感的游戏交互体验。"></p>
+      <a class="cta" href="projects.html" data-lang data-lang-en="View Projects" data-lang-cn="查看作品">View Projects</a>
+      <a class="cta" href="about.html" data-lang data-lang-en="About Me" data-lang-cn="关于我">About Me</a>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="color:#fff;margin-top:36px" data-lang data-lang-en="Featured Projects" data-lang-cn="精选作品"></h2>
+    <div class="projects-grid">
+      <a class="card" href="projects.html#p1">
+        <img src="assets/images/project1.jpg" alt="Project 1">
+        <div class="meta">
+          <div class="tag" data-lang data-lang-en="FPS · HUD" data-lang-cn="FPS · HUD">FPS · HUD</div>
+          <div class="project-title" data-lang data-lang-en="Project Nova" data-lang-cn="项目：Nova">Project Nova</div>
+          <p data-lang data-lang-en="Sci-fi FPS interface with tactical clarity." data-lang-cn="科幻FPS界面，强调战术清晰性。">Sci-fi FPS interface with tactical clarity.</p>
+        </div>
+      </a>
+      <a class="card" href="projects.html#p2">
+        <img src="assets/images/project2.jpg" alt="Project 2">
+        <div class="meta">
+          <div class="tag" data-lang data-lang-en="RPG · HUD" data-lang-cn="RPG · HUD">RPG · HUD</div>
+          <div class="project-title" data-lang data-lang-en="Project Aster" data-lang-cn="项目：Aster">Project Aster</div>
+          <p data-lang data-lang-en="Minimal AR-style menus for narrative RPG." data-lang-cn="为叙事RPG设计的极简AR风格菜单。">Minimal AR-style menus for narrative RPG.</p>
+        </div>
+      </a>
+      <a class="card" href="projects.html#p3">
+        <img src="assets/images/project3.jpg" alt="Project 3">
+        <div class="meta">
+          <div class="tag" data-lang data-lang-en="Mobile · UX" data-lang-cn="移动 · 交互">Mobile · UX</div>
+          <div class="project-title" data-lang data-lang-en="Project Echo" data-lang-cn="项目：Echo">Project Echo</div>
+          <p data-lang data-lang-en="Streamlined mobile HUD with adaptive layout." data-lang-cn="具有自适应布局的移动HUD设计。">Streamlined mobile HUD with adaptive layout.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Yumi. All Rights Reserved.
+  </footer>
+</main>
+<script src="assets/js/lang.js"></script>
+</body>
+</html>
